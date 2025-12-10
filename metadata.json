@@ -1,0 +1,7 @@
+{
+  "name": "MindfulPath",
+  "description": "A comprehensive mental health support platform offering mood tracking, AI counseling, peer support, and mindfulness resources.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
